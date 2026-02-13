@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "mowen-mcp-server"
+name = "iflow-mcp_z4656207-mowen-mcp-server"
 version = "0.2.0"
 description = "墨问笔记API的MCP服务器封装，支持在Cursor、Claude Desktop等MCP客户端中操作墨问笔记，包含文件上传功能"
 readme = "README.md"
@@ -46,7 +46,7 @@ dependencies = [
 "墨问API文档" = "https://mowen.apifox.cn/"
 
 [project.scripts]
-mowen-mcp-server = "mowen_mcp_server.server:main"
+iflow-mcp_z4656207-mowen-mcp-server = "mowen_mcp_server.server:main"
 
 [project.optional-dependencies]
 dev = [
